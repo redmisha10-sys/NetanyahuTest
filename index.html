@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bibi Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <div class="bg-img bg-a"></div>
+  <div class="bg-img bg-b"></div>
+</div>
+<div class="bg-overlay" aria-hidden="true"></div>
+
+<main class="app">
+
+  <section id="screen-start" class="screen active">
+    <span class="kicker">Certified Nonsense</span>
+    <h1 id="test-title"></h1>
+    <p id="test-subtitle"></p>
+    <button class="btn btn-primary" id="start-btn">Start the assessment</button>
+    <p class="disclaimer" id="test-disclaimer"></p>
+  </section>
+
+  <section id="screen-quiz" class="screen">
+    <div class="progress"><span id="progress-bar"></span></div>
+    <div class="counter" id="counter"></div>
+    <h2 id="question-text"></h2>
+    <div class="options" id="options"></div>
+  </section>
+
+  <section id="screen-result" class="screen">
+    <span class="kicker">Your official diagnosis</span>
+    <h2 class="result-title" id="result-title"></h2>
+    <p id="result-text"></p>
+    <p class="result-score" id="result-score"></p>
+    <div class="result-actions">
+      <button class="btn btn-primary" id="download-btn">Download certificate 📜</button>
+      <button class="btn btn-primary" id="restart-btn">Take it again</button>
+    </div>
+  </section>
+
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<audio id="bg-music" loop preload="none">
+  <source src="music.ogg" type="audio/ogg">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+<button id="mute-btn" class="mute-btn" type="button" aria-label="Mute / unmute music">🔊</button>
+
+<script src="app.js" defer></script>
+</body>
+</html>
